@@ -1,0 +1,82 @@
+{
+  "modules": {
+    "Auto Crystal": {
+      "enabled": false
+    },
+    "Auto Hit Crystal": {
+      "enabled": false
+    },
+    "Anchor Macro": {
+      "enabled": false
+    },
+    "Safe Anchor": {
+      "enabled": false
+    },
+    "Air Place Macro": {
+      "enabled": false
+    },
+    "Hover Totem": {
+      "enabled": false
+    },
+    "Auto Inventory Totem": {
+      "enabled": false
+    },
+    "Aim Assist": {
+      "enabled": false
+    },
+    "TriggerBot": {
+      "enabled": true,
+      "settings": {
+        "Min delay": 40,
+        "Max delay": 90,
+        "Charge": 100,
+        "Criticals": "Smart",
+        "Skip shields": true,
+        "Weapons only": true
+      }
+    },
+    "Shield Break": {
+      "enabled": true,
+      "settings": {
+        "Auto hit": true,
+        "Min hit delay": 50,
+        "Max hit delay": 120
+      }
+    },
+    "Auto Mace": {
+      "enabled": false
+    },
+    "Auto Pot": {
+      "enabled": false
+    },
+    "Auto Tool": {
+      "enabled": false
+    },
+    "Fast Place": {
+      "enabled": false
+    },
+    "Fast XP": {
+      "enabled": false
+    },
+    "Sprint": {
+      "enabled": true
+    },
+    "WTap": {
+      "enabled": true,
+      "settings": {
+        "Delay ticks": 1,
+        "Release ticks": 1,
+        "Chance": 100
+      }
+    },
+    "Auto Jump Reset": {
+      "enabled": true
+    },
+    "Instant Lunge": {
+      "enabled": false
+    },
+    "Auto Pearl Catch": {
+      "enabled": false
+    }
+  }
+}

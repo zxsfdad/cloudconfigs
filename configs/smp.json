@@ -1,0 +1,64 @@
+{
+  "modules": {
+    "Auto Crystal": {
+      "enabled": false
+    },
+    "Auto Hit Crystal": {
+      "enabled": false
+    },
+    "Anchor Macro": {
+      "enabled": false
+    },
+    "Safe Anchor": {
+      "enabled": false
+    },
+    "Air Place Macro": {
+      "enabled": false
+    },
+    "Hover Totem": {
+      "enabled": true
+    },
+    "Auto Inventory Totem": {
+      "enabled": true
+    },
+    "Aim Assist": {
+      "enabled": false
+    },
+    "TriggerBot": {
+      "enabled": false
+    },
+    "Shield Break": {
+      "enabled": false
+    },
+    "Auto Mace": {
+      "enabled": false
+    },
+    "Auto Pot": {
+      "enabled": false
+    },
+    "Auto Tool": {
+      "enabled": true
+    },
+    "Fast Place": {
+      "enabled": false
+    },
+    "Fast XP": {
+      "enabled": false
+    },
+    "Sprint": {
+      "enabled": true
+    },
+    "WTap": {
+      "enabled": false
+    },
+    "Auto Jump Reset": {
+      "enabled": false
+    },
+    "Instant Lunge": {
+      "enabled": false
+    },
+    "Auto Pearl Catch": {
+      "enabled": false
+    }
+  }
+}
