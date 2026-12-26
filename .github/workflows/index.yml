@@ -1,0 +1,28 @@
+```yaml
+name: index configs
+
+on:
+  push:
+    paths: ["configs/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild configs/index.json
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          names = sorted(p.stem for p in pathlib.Path("configs").glob("*.json") if p.stem != "index")
+          pathlib.Path("configs/index.json").write_text(json.dumps(names))
+          PY
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add configs/index.json
+          git diff --cached --quiet || (git commit -m "Update config index" && git push)
+```
