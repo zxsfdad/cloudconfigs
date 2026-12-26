@@ -1,6 +1,6 @@
 name: index configs
 
-on:
+"on":
   push:
     paths:
       - "configs/*.json"
@@ -27,9 +27,7 @@ jobs:
               if p.stem != "index"
           )
 
-          pathlib.Path("configs/index.json").write_text(
-              json.dumps(names)
-          )
+          pathlib.Path("configs/index.json").write_text(json.dumps(names))
           PY
 
           git config user.name "github-actions[bot]"
